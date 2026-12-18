@@ -8,7 +8,7 @@ import './index.css'
 
 // Ініціалізація з твоїм API Key та Host [cite: 495, 496]
 posthog.init('phc_zpLCfFFds9J4kTQBZmhUewNUda9RAi8KaWKX9EjTx22N', {
-  api_host: 'https://posthog.com',
+  api_host: 'https://eu.posthog.com',
   ui_host: 'https://eu.posthog.com',
   person_profiles: 'always'
 })
