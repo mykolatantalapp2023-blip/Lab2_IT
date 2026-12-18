@@ -19,7 +19,7 @@ const app = createApp(App)
 Sentry.init({
   app,
   // Твій персональний DSN ключ [cite: 71, 79]
-  dsn: "https://00a15e4bb3de8649d48e0a89b6a05b70@o4511101256335360.ingest.de.sentry.io/4511101292445776",
+  dsn: "https://0b20ff1946b8a746430f4b376f226304@o4512621854851072.ingest.de.sentry.io/4512621866778704",
   
   integrations: [
     Sentry.browserTracingIntegration(), // Відстеження продуктивності [cite: 82, 345]
@@ -39,8 +39,8 @@ Sentry.init({
 // Додаємо ідентифікацію користувача для Кроку 3
 Sentry.setUser({
   id: "6-semester-student", // твій унікальний ID
-  email: "yulia@example.com", // твій email для звіту
-  username: "YuliaHabra"     // твоє ім'я/нікнейм
+  email: "mykola.tantala.pp.2023@lpnu.ua", // твій email для звіту
+  username: "mykolatantalapp2023-blip"     // твоє ім'я/нікнейм
 });
 
 app.use(createPinia())
